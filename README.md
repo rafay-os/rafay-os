@@ -68,9 +68,9 @@ A web-based hydrological and satellite observation dashboard for Pakistan's rive
 |---|---|---|
 | [1U Cubesat](https://github.com/rafay-os/1U-CubeSat)| 3D Design of a Cubesat | Easyeda |
 | [Mini Rocket flight computer](https://github.com/rafay-os/AeroS3-Prototype) | Mini Rocket flight computer | Easyeda |
-| [2D-Quantum-Random-Walk]([https://github.com/rafay-os/LiveWeatherApp](https://github.com/rafay-os/2D-Quantum-Random-Walk-and-Shannon-Entropy-Visualizer)) | Live weather and forecasts by city | HTML, CSS, JavaScript |
+| [2D-Quantum-Random-Walk](https://github.com/rafay-os/2D-Quantum-Random-Walk-and-Shannon-Entropy-Visualizer) | ESP32-S31 project that simulates 2D particle diffusion | ESP_IDF, C++, JavaScript |
 | [Binary Converter](https://github.com/rafay-os/BINARY-APP) | Desktop app for text and binary conversion | Python, PyQt5 |
-| [Portfolio](https://github.com/rafay-os/portfolio) | Interactive personal portfolio | HTML, CSS, JavaScript |
+| [Quantum-Random-Number-Generator](https://github.com/rafay-os/Quantum-Random-Number-Generator-QRNG-) | A random number generator built with just an ESP32-S31, using no external sensors. | Hardware, C++, ESP_IDF |
 
 ---
 
