@@ -24,13 +24,13 @@ I'm a developer from **Jauharabad, Pakistan**, working across hardware prototypi
 
 <img width="16" height="16" src="assets/binoculars.svg"> Currently building **[Pakistan EarthWatch](https://github.com/rafay-os/Pakistan-EarthWatch)**
 <br/>
-<img width="16" height="16" src="assets/seedling.svg"> Currently learning **Advanced C++ and Python Automation**
+<img width="16" height="16" src="assets/seedling.svg"> Leveling up in **Advanced C++** and **Python Automation**
 <br/>
-<img width="16" height="16" src="assets/comment.svg"> Ask me about **HTML5, CSS3, JavaScript, Python and Arduino**
+<img width="16" height="16" src="assets/comment.svg"> Ask me about **Python, Arduino, ESP32 (ESP-IDF C)** and **serial data visualization**
 <br/>
-<img width="16" height="16" src="assets/handshake.svg"> Open to collaborating on **web dashboards and IoT projects**
+<img width="16" height="16" src="assets/handshake.svg"> Open to collaborating on **IoT sensing, real-time dashboards** and **quantum-inspired hardware projects**
 <br/>
-<img width="16" height="16" src="assets/bolt.svg"> Fun fact: **I build smart IoT gadgets out of everyday electronics**
+<img width="16" height="16" src="assets/bolt.svg"> Fun fact: **I turn ESP32 hardware noise into random walks and measure their Shannon entropy**
 
 ---
 
