@@ -66,7 +66,7 @@ A web-based hydrological and satellite observation dashboard for Pakistan's rive
 
 | Project | What it does | Tech |
 |---|---|---|
-| [Arduino Radar System](https://github.com/rafay-os/RADAR-DECTECTION-USING-ARDUINO) | Ultrasonic and servo scanning radar with voice alerts | Arduino |
+| [1U Cubesat](https://github.com/rafay-os/1U-CubeSat)| 3D Design of a Cubesat | Easyeda |
 | [PC Controlled Buzzer](https://github.com/rafay-os/Arduino-Based-PC-Controlled-Buzzer) | Triggers an Arduino buzzer from a PC over serial | Arduino, Processing |
 | [Weather Forecast App](https://github.com/rafay-os/LiveWeatherApp) | Live weather and forecasts by city | HTML, CSS, JavaScript |
 | [Binary Converter](https://github.com/rafay-os/BINARY-APP) | Desktop app for text and binary conversion | Python, PyQt5 |
