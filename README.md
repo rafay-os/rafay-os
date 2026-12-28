@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-rafay--os-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rafay-os)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-0369A1?style=for-the-badge&logo=githubpages&logoColor=white)](https://rafay-os.github.io/dev-roex/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=for-the-badge)](https://www.linkedin.com/in/hafiz-abdul-rafay-4577a5395)
-[![Instagram](https://img.shields.io/badge/Instagram-dev__roex-0369A1?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dev_roex/)
+[![Instagram](https://img.shields.io/badge/Instagram-qubit.os-0369A1?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/qubit.os/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roex.hq@gmail.com)
 
 </div>
