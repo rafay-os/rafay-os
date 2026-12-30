@@ -14,6 +14,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-qubit.os-0369A1?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/qubit.os/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roex.hq@gmail.com)
 
+[![YouTube](https://img.shields.io/badge/Instagram-qubit.os-0369A1?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@quantro.space7/)
+
 </div>
 
 ---
